@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#020817">
+  <meta name="description" content="JARVIS 1.0 Personal AI Assistant">
+  <title>JARVIS 1.0</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app">
+
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon">J</div>
+        <div>
+          <h1>J.A.R.V.I.S.</h1>
+          <p>PERSONAL AI SYSTEM</p>
+        </div>
+      </div>
+      <div class="connection">
+        <span class="live-dot"></span>
+        <span id="status">SYSTEM ONLINE</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">STARK TECHNOLOGY INTERFACE</p>
+        <h2>GOOD EVENING</h2>
+        <p class="subtitle">How may I assist you today?</p>
+
+        <div class="reactor" id="core">
+          <div class="ring ring-one"></div>
+          <div class="ring ring-two"></div>
+          <div class="ring ring-three"></div>
+          <button id="mic" class="core-button" aria-label="Activate JARVIS">
+            <span>J</span>
+            <small>ACTIVATE</small>
+          </button>
+        </div>
+
+        <p class="core-status" id="brainStatus">JARVIS STANDBY</p>
+      </section>
+
+      <section class="assistant-panel">
+        <div class="panel-heading">
+          <h3>ASSISTANT TERMINAL</h3>
+          <span>V 1.0</span>
+        </div>
+
+        <div id="chat" class="chat">
+          <div class="message jarvis-message">
+            <span class="message-label">JARVIS</span>
+            <p>Hello! I am JARVIS. Your personal assistant is ready.</p>
+          </div>
+        </div>
+
+        <div class="input-area">
+          <input
+            type="text"
+            id="command"
+            placeholder="Type a command..."
+            autocomplete="off"
+          >
+          <button id="send" type="button">SEND</button>
+        </div>
+
+        <div class="quick-actions">
+          <button data-command="Hello JARVIS">HELLO</button>
+          <button data-command="What time is it?">TIME</button>
+          <button data-command="What is today's date?">DATE</button>
+          <button data-command="Help">HELP</button>
+        </div>
+      </section>
+
+      <section class="settings-panel">
+        <h3>VOICE SETTINGS</h3>
+
+        <label for="language">Recognition language</label>
+        <select id="language">
+          <option value="en-IN">English (India)</option>
+          <option value="ta-IN">Tamil</option>
+        </select>
+
+        <label for="replyLanguage">Reply language</label>
+        <select id="replyLanguage">
+          <option value="en-IN">English</option>
+          <option value="ta-IN">Tamil</option>
+        </select>
+
+        <button id="stop" type="button">STOP VOICE</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>JARVIS 1.0 · PERSONAL AI INTERFACE</p>
+      <p>DESIGNED FOR ANDROID</p>
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
